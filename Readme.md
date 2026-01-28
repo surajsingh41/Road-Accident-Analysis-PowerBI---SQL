@@ -68,7 +68,7 @@ The data is used strictly for analytical and educational purposes.
 4. Refer to the SQL documentation for detailed query logic.
 
 ---
-
+```
 ## Project Structure
 
 Road-Accident-Analysis-PowerBI/
@@ -84,7 +84,7 @@ Road-Accident-Analysis-PowerBI/
 │
 └── data/
 └── data_source_info.txt
-
+```
 
 
 ---
